@@ -1,0 +1,5 @@
+# RabTech Academy Internship — Task 05: Cryptography, Key Management & Secure Auth
+# Python Dependencies for Applied Cryptography Demonstrations
+
+cryptography>=50.0.1
+bcrypt>=5.0.0
