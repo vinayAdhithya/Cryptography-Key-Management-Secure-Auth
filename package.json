@@ -1,0 +1,26 @@
+{
+  "name": "rabtech-task-05-cryptography",
+  "version": "1.0.0",
+  "description": "RabTech Academy Internship Task 05: Cryptography, Key Management & Secure Auth (Node.js Implementation)",
+  "main": "aes_gcm_demo.js",
+  "scripts": {
+    "test:aes": "node aes_gcm_demo.js",
+    "test:rsa": "node rsa_signature_demo.js",
+    "test:bcrypt": "node bcrypt_password_demo.js",
+    "test": "node aes_gcm_demo.js && node rsa_signature_demo.js && node bcrypt_password_demo.js"
+  },
+  "keywords": [
+    "cryptography",
+    "aes-256-gcm",
+    "rsa-2048",
+    "rsa-pss",
+    "bcrypt",
+    "key-management",
+    "secure-auth"
+  ],
+  "author": "Rushikesh Nirmal",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.3"
+  }
+}
